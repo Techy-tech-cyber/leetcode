@@ -68,6 +68,7 @@ codes
 | [0022-generate-parentheses](https://github.com/Techy-tech-cyber/leetcode/tree/master/0022-generate-parentheses) |
 | [0049-group-anagrams](https://github.com/Techy-tech-cyber/leetcode/tree/master/0049-group-anagrams) |
 | [0067-add-binary](https://github.com/Techy-tech-cyber/leetcode/tree/master/0067-add-binary) |
+| [0071-simplify-path](https://github.com/Techy-tech-cyber/leetcode/tree/master/0071-simplify-path) |
 | [0125-valid-palindrome](https://github.com/Techy-tech-cyber/leetcode/tree/master/0125-valid-palindrome) |
 | [0168-excel-sheet-column-title](https://github.com/Techy-tech-cyber/leetcode/tree/master/0168-excel-sheet-column-title) |
 | [0171-excel-sheet-column-number](https://github.com/Techy-tech-cyber/leetcode/tree/master/0171-excel-sheet-column-number) |
@@ -221,6 +222,7 @@ codes
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/Techy-tech-cyber/leetcode/tree/master/0020-valid-parentheses) |
+| [0071-simplify-path](https://github.com/Techy-tech-cyber/leetcode/tree/master/0071-simplify-path) |
 | [0094-binary-tree-inorder-traversal](https://github.com/Techy-tech-cyber/leetcode/tree/master/0094-binary-tree-inorder-traversal) |
 | [0144-binary-tree-preorder-traversal](https://github.com/Techy-tech-cyber/leetcode/tree/master/0144-binary-tree-preorder-traversal) |
 | [0234-palindrome-linked-list](https://github.com/Techy-tech-cyber/leetcode/tree/master/0234-palindrome-linked-list) |
